@@ -260,7 +260,7 @@ data/
 ### 1. Installation
 
 ```bash
-git clone https://github.com/XLaiHuy/EfficientNet-Hybrid-FER.git
+git clone https://github.com/minhtangithu0b123/EfficientNet-Hybrid-FER.git
 cd EfficientNet-Hybrid-FER
 
 python -m venv .venv
